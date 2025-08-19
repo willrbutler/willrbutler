@@ -26,9 +26,5 @@ I'm a 29-year-old IT Technician at Boston Metal with a passion for data science 
 - 🏭 Industrial Technology & Innovation
 - 🤖 Automation & Process Optimization
 
-## 📫 How to Reach Me
-- LinkedIn: [Your LinkedIn]
-- Email: [Your professional email]
-
 ## 📊 GitHub Stats
 ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=willrbutler&show_icons=true&theme=dark)
